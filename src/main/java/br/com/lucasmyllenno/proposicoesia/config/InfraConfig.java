@@ -35,7 +35,7 @@ public class InfraConfig {
 
     /**
      * Cache em memória (Caffeine). TTLs por cache definidos em
-     * {@link br.com.lucasmyllenno.proposicoesia.proposicao.ProposicaoService}
+     * {@link br.com.lucasmyllenno.proposicoesia.service.ProposicaoService}
      * e no serviço de interpretação via chaves que incluem a última tramitação.
      */
     @Bean

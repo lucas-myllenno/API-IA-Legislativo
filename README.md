@@ -45,7 +45,7 @@ mvn test
 
 ## Arquitetura em uma frase
 
-Monólito modular em camadas, organizado por funcionalidade
-(`proposicao`, `interpretacao`), com as integrações externas isoladas
-atrás de interfaces (`FonteProposicoes`, `InterpretadorIA`) — complexidade
-proporcional ao problema, evolução por adição de módulos.
+Monólito modular em camadas técnicas (`controller`, `service`, `config`,
+`shared`, `domain`), com as integrações externas isoladas atrás de
+interfaces no `domain` (`FonteProposicoes`, `InterpretadorIA`) —
+complexidade proporcional ao problema, evolução por adição de módulos.
