@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: api-ia-legislativo
+  threads:
+    virtual:
+      enabled: true
+
+server:
+  port: ${PORT:8080}
+
+camara:
+  base-url: ${CAMARA_BASE_URL:https://dadosabertos.camara.leg.br/api/v2}
+  timeout: ${CAMARA_TIMEOUT:5s}
+
+genai:
+  # A chave NUNCA vai no código: exporte GOOGLE_API_KEY no ambiente.
+  api-key: ${GOOGLE_API_KEY:}
+  modelo: ${GENAI_MODELO:gemini-3.8-flash}
+  temperatura: ${GENAI_TEMPERATURA:0.2}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
